@@ -1,4 +1,3 @@
-# Welcome to the SimpleDFPlayerMini-for-MicroPython wiki!
 ## Function calls
 
 * `next_track()` --> plays the next track/file
