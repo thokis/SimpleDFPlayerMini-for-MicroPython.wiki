@@ -1,4 +1,5 @@
 Equalizers
+
 0. Normal (default)
 1. Pop
 2. Rock
@@ -7,6 +8,7 @@ Equalizers
 5. Base
 
 Playback modes
+
 0. Repeat
 1. Folder repeat
 2. Single repeat
