@@ -1,6 +1,6 @@
 Equalizers
 
-0. Normal
+0. Normal (default)
 1. Pop
 2. Rock
 3. Jazz
