@@ -10,6 +10,6 @@ Equalizers
 Playback modes
 
 0. Repeat
-1. Folder repeat
+1. Folder repeat (default)
 2. Single repeat
 3. Random
