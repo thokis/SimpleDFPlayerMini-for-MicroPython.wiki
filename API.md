@@ -9,7 +9,7 @@
 * `set_eq(equalizer)` --> sets the equalizer to the given equalizer
 * `set_mode(mode)` --> sets the playback mode to the given mode
 * `suspend()` --> enters lowpower mode
-* `resume()` --> selects the SD-Card as source and resumes from lowpower mode
+* `resume()` --> leaves lowpower mode
 * `reset()` --> resets the hardware
 * `play()` --> start playback
 * `pause()` --> pause playback
